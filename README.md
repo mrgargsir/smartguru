@@ -229,7 +229,7 @@ The name is literal: **Smart** — for the automation doing the work — plus **
 ## 💻 System Requirements
 
 ### Minimum Requirements:
-- 🖥️ Windows 7 / 8 / 10 / 11
+- 🖥️ Windows 10 / 11
 - 📊 Microsoft Excel 2016 or later
 - 🌐 Google Chrome or Microsoft Edge
 - 💾 4GB RAM
